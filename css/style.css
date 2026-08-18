@@ -1,0 +1,309 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+
+/* =========================
+   Body
+========================= */
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f1f5f9;
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 15px;
+}
+
+
+/* =========================
+   Quiz Container
+========================= */
+
+.quiz-container {
+    width: 100%;
+    max-width: 700px;
+    background: white;
+    padding: 28px;
+    border-radius: 24px;
+    box-shadow:
+        0 15px 40px rgba(0, 0, 0, 0.08);
+}
+
+
+/* =========================
+   Header
+========================= */
+
+.quiz-header {
+    text-align: center;
+}
+
+
+h1 {
+    font-size: 40px;
+    margin-bottom: 5px;
+}
+
+
+.quiz-header p {
+    font-size: 18px;
+    color: #64748b;
+}
+
+
+/* =========================
+   Progress Bar
+========================= */
+
+.progress-container {
+    width: 100%;
+    height: 8px;
+    background: #e5e7eb;
+    border-radius: 10px;
+    overflow: hidden;
+    margin: 18px 0 25px;
+}
+
+
+.progress-bar {
+    width: 20%;
+    height: 100%;
+    background: #6366f1;
+    border-radius: 10px;
+    transition: width 0.3s ease;
+}
+
+
+/* =========================
+   Question
+========================= */
+
+#question {
+    font-size: 27px;
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+
+/* =========================
+   Answers
+========================= */
+
+#answers {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+
+.answer-btn {
+    width: 100%;
+    padding: 13px 16px;
+    border: 2px solid #e2e8f0;
+    background: white;
+    border-radius: 12px;
+    text-align: left;
+    font-size: 18px;
+    line-height: 1.2;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+
+.answer-btn:hover {
+    border-color: #6366f1;
+    background: #f8fafc;
+}
+
+
+/* =========================
+   Correct Answer
+========================= */
+
+.answer-btn.correct {
+    background: #22c55e;
+    border-color: #22c55e;
+    color: white;
+}
+
+
+/* =========================
+   Wrong Answer
+========================= */
+
+.answer-btn.wrong {
+    background: #ef4444;
+    border-color: #ef4444;
+    color: white;
+}
+
+
+/* =========================
+   Disabled
+========================= */
+
+.answer-btn:disabled {
+    cursor: not-allowed;
+}
+
+
+/* =========================
+   Next Button
+========================= */
+
+#nextBtn {
+    width: 100%;
+    padding: 13px;
+    margin-top: 18px;
+    border: none;
+    border-radius: 12px;
+    background: #6366f1;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: 0.2s;
+}
+
+
+#nextBtn:hover {
+    background: #4f46e5;
+}
+
+
+/* =========================
+   Score
+========================= */
+
+.score {
+    text-align: center;
+
+    margin-top: 15px;
+
+    font-size: 22px;
+
+    font-weight: 600;
+
+    color: #334155;
+}
+
+
+/* =========================
+   Result
+========================= */
+
+#resultArea {
+    text-align: center;
+}
+
+
+#resultArea h2 {
+    font-size: 30px;
+    margin-bottom: 20px;
+}
+
+
+#finalScore {
+    font-size: 26px;
+    margin-bottom: 18px;
+}
+
+
+#restartBtn {
+    width: 100%;
+    padding: 14px;
+    border: none;
+    border-radius: 12px;
+    background: #6366f1;
+    color: white;
+    font-size: 20px;
+    font-weight: bold;
+    cursor: pointer;
+}
+
+
+#restartBtn:hover {
+    background: #4f46e5;
+}
+
+
+/* =========================
+   Hidden
+========================= */
+
+.hidden {
+    display: none;
+}
+
+
+/* =========================
+   Mobile
+========================= */
+
+@media (max-width: 600px) {
+
+    body {
+        padding: 10px;
+    }
+
+
+    .quiz-container {
+        padding: 20px;
+        border-radius: 20px;
+    }
+
+
+    h1 {
+        font-size: 34px;
+    }
+
+
+    .quiz-header p {
+        font-size: 17px;
+    }
+
+
+    #question {
+        font-size: 23px;
+        margin-bottom: 15px;
+    }
+
+
+    #answers {
+        gap: 7px;
+    }
+
+
+    .answer-btn {
+        padding: 12px 14px;
+        font-size: 17px;
+    }
+
+    .answer-btn:focus {
+        outline: none;
+    }
+
+    .answer-btn:focus,
+    .answer-btn:focus-visible {
+        outline: none;
+    }
+
+
+    #nextBtn {
+        padding: 12px;
+        font-size: 18px;
+        margin-top: 15px;
+    }
+
+
+    .score {
+        margin-top: 12px;
+        font-size: 20px;
+    }
+
+}

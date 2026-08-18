@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="css/style.css">
+
+    <title>Quiz App</title>
+</head>
+
+<body>
+
+    <div class="quiz-container">
+
+        <!-- =========================
+             Quiz Header
+        ========================== -->
+
+        <div class="quiz-header">
+
+            <h1>Quiz App</h1>
+
+            <p>
+                Question
+                <span id="questionNumber">1</span>
+                of
+                <span id="totalQuestions">5</span>
+            </p>
+
+        </div>
+
+
+        <!-- =========================
+             Progress Bar
+        ========================== -->
+
+        <div class="progress-container">
+
+            <div
+                class="progress-bar"
+                id="progressBar">
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             Quiz Area
+        ========================== -->
+
+        <div id="quizArea">
+
+            <div class="quiz-box">
+
+                <h2 id="question">
+                    What does HTML stand for?
+                </h2>
+
+
+                <!-- Answers -->
+
+                <div
+                    id="answers"
+                    class="answers">
+                </div>
+
+
+                <!-- Next Button -->
+
+                <button id="nextBtn">
+                    Next
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <!-- =========================
+             Result Area
+        ========================== -->
+
+        <div
+            id="resultArea"
+            class="hidden">
+
+            <h2>
+                Quiz Completed! 🎉
+            </h2>
+
+            <p id="finalScore">
+                Your Final Score: 0 / 5
+            </p>
+
+            <button id="restartBtn">
+                Restart Quiz
+            </button>
+
+        </div>
+
+
+        <!-- =========================
+             Score
+        ========================== -->
+
+        <div class="score">
+            Score: <span id="score">0</span>
+        </div>
+
+    </div>
+
+
+    <script src="js/index.js"></script>
+
+</body>
+
+</html>
